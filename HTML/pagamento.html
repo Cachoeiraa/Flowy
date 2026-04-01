@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagamento</title>
+</head>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<style>/* --- SEÇÃO DE PAGAMENTO SIMPLES (REMODELADA) --- */
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+    background: linear-gradient(
+        to bottom,
+        #1e88e5 0%,   /* azul em cima */
+        #42a5f5 40%,  /* azul mais claro */
+        #FFC107 100%  /* amarelo embaixo */
+    );
+
+    font-family: 'Poppins', sans-serif;
+}
+
+
+.payment-selection-simple {
+    max-width: 850px;
+    margin: 40px auto 80px auto;
+    padding: 40px 30px;
+
+    background: linear-gradient(
+        to bottom,
+        #ffffff 0%,
+        #f1f514 40%,   
+        #eede00 100%   
+    );
+
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+
+.payment-selection-simple h2 {
+    font-family: 'Poppins', sans-serif;
+    color: #000;
+    margin-bottom: 30px;
+    font-size: 2.2em;
+    font-weight: 600;
+}
+ 
+
+.payment-options-simple {
+    display: flex;
+    justify-content: space-between; /* Espaçamento igual entre eles */
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+/* Botões de Método de Pagamento */
+.payment-tab {
+    flex: 1; 
+    padding: 25px 15px; /* Mais padding para um visual mais limpo */
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #fcfcfc;
+    transition: all 0.2s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    font-size: 1em;
+    font-weight: normal;
+    color: #333;
+    height: 140px; /* Altura fixa para alinhar */
+}
+
+.payment-tab:hover {
+    background-color: #f0f0f0;
+    border-color: #bbb;
+}
+
+.payment-tab.active-tab {
+    border-color: #ddd; 
+    background-color: #fff8f8; 
+    box-shadow: 0 0 8px rgba(229, 9, 20, 0.1);
+}
+
+.method-icon {
+    font-size: 2.5em; /* Ícones em Emoji/Texto maiores */
+    margin-bottom: 8px;
+}
+
+.payment-tab span {
+    font-weight: bold;
+    color: #212121;
+    margin-bottom: 5px;
+}
+
+.details-simple {
+    font-size: 0.85em;
+    color: #777;
+    margin: 0;
+}
+
+/* --- FOOTER DECENTE --- */
+
+footer {
+    margin-top: auto; /* empurra o footer para o final */
+    background-color: #212121;
+    color: #aaa;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.9em;
+}
+
+
+/* Responsividade do Footer */
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .footer-logo, .footer-links, .footer-contact {
+        padding: 15px 0;
+        min-width: 100%;
+    }
+    .footer-links ul {
+        padding: 0;
+    }
+}
+
+.finalize-btn {
+    text-decoration: none;
+    background-color: #FFC107;
+    color: #333;
+    border: none;
+    padding: 18px 40px;
+    border-radius: 50px;
+    font-size: 1.2em;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s, box-shadow 0.3s;
+
+    width: 100%;
+    max-width: 300px;
+
+    display: block;          /* MUITO IMPORTANTE */
+    margin: 30px auto 0;     /* centraliza horizontalmente */
+
+    text-transform: uppercase;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+.finalize-btn:hover {
+    background-color: #FFD700; /* Um amarelo ligeiramente mais claro ao passar o mouse */
+    transform: translateY(-2px); /* Elevação suave */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3); /* Sombra mais forte no hover */
+}
+
+</style>
+<body>
+<section class="payment-selection-simple">
+        <h2>Passo 2: Selecione o Método de Pagamento</h2>
+        
+        <div class="payment-options-simple">
+            
+            <button class="payment-tab active-tab" onclick="alert('Pix Selecionado!')">
+                <span class="method-icon">🏦</span>
+                <span>PIX - Pagamento Instantâneo</span>
+                <p class="details-simple">Acesso liberado em instantes.</p>
+            </button>
+
+            <button class="payment-tab" onclick="alert('Cartão de Crédito selecionado!')">
+                <span class="method-icon">💳</span>
+                <span>Cartão de Crédito</span>
+                <p class="details-simple">Ganhe 5% de desconto na assinatura</p>
+            </button>
+            
+            <button class="payment-tab" onclick="alert('Boleto Bancário selecionado!')">
+                <span class="method-icon">📜</span>
+                <span>Boleto Bancário</span>
+                <p class="details-simple">Compensação em até 3 dias úteis.</p>
+            </button>
+
+        </div>
+        
+         <a href="video.html" class="finalize-btn">Confirmar e Continuar</a>
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h3>🎬 Flowy</h3>
+                <p>A melhor plataforma de entretenimento.</p>
+            </div>
+    </footer>
+</body>
+</html>

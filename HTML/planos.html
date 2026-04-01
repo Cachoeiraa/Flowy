@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<style>
+*{
+    box-sizing: border-box;
+    font-family: 'Poppins', system-ui, sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(180deg,#000000 45%, #e71d1d 100%);
+    color: #eee;
+    overflow-x: hidden;
+}
+
+h1{
+    text-align: center;
+    font-size: 64px;
+    margin: 50px 0 60px;
+    letter-spacing: 4px;
+}
+
+.planos{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: stretch;
+    padding-bottom: 80px;
+}
+
+/* CARD */
+.card{
+    background: linear-gradient(180deg, #141414, #0b0b0b);
+    width: 18rem;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,.6);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.card:hover{
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 0 30px 60px rgba(0,0,0,.8);
+}
+
+/* PLANO DESTAQUE */
+.card:nth-child(2){
+    border: 2px solid #e71d1d;
+    transform: scale(1.05);
+}
+
+/* IMAGEM */
+.card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* TEXTO */
+.card h5{
+    font-weight: 600;
+    font-size: 18px;
+    margin: 18px 16px 6px;
+}
+
+.card p{
+    margin: 0 16px 14px;
+    color: #ffb3b3;
+    font-weight: 500;
+}
+
+/* LISTA */
+.card ul{
+    margin: 0;
+    padding: 0 18px 20px;
+    list-style: none;
+}
+
+.card li{
+    font-size: 14px;
+    color: #ddd;
+    margin-bottom: 10px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.card li::before{
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #e71d1d;
+    font-size: 13px;
+}
+</style>
+<body>
+  <h1>PLANOS</h1>
+
+<div class="planos">
+
+  <div class="card">
+    <img src="../img/arrozcomfeijao.jpg">
+    <h5>Plano Arroz com Feijão</h5>
+    <p>Plano Básico - R$18,90</p>
+    <ul>
+      <li>Boa qualidade de vídeo e áudio</li>
+      <li>Resolução 1080p</li>
+      <li>Até 2 dispositivos</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <img src="../img/Strogonoff-de-Frango.webp">
+    <h5>Plano Strogonoff</h5>
+    <p>Plano Supreme - R$29,90</p>
+    <ul>
+      <li>Boa qualidade de vídeo e áudio</li>
+      <li>Resolução 1080p</li>
+      <li>Até 4 dispositivos</li>
+      <li>Download offline</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <img src="../img/churrasco.webp">
+    <h5>Plano Churrasco</h5>
+    <p>Plano Deluxe - R$67,67</p>
+    <ul>
+      <li>Qualidade impecável</li>
+      <li>Resolução 8K</li>
+      <li>Até 10 dispositivos</li>
+      <li>Offline na melhor qualidade</li>
+    </ul>
+  </div>
+
+</div>
+</body>
+</html>

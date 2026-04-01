@@ -1,0 +1,11 @@
+Esse é o meu primeiro projeto :)
+Como ultilizar o projeto
+- Ter o xampp (ou outro servidor php local) baixado e executa-lo
+- ter o php myadmin instalado
+- abrir o localhost/phpmyadmin, criar um banco de dados chamado "flowy" e colar o SQL "flowy (1)" no db
+Seguindo esse passo a passo, se você abrir localhost/Projeto-Flowy/HTML/index.html vai abrir a página inicial
+Extra: 
+- Pelo phpmyadmin, crie um admin por lá
+após isso acesse: localhost/Projeto-Flowy/flowy
+Entre no login, logue com o admin que criou e pronto, você tem um painel onde pode criar e editar usuários e admins!
+Qualquer erro me contate para eu deixar tudo atualizado e arrumado

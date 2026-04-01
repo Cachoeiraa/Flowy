@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagamento</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f7f6;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #212121;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px 20px;
+    flex-grow: 1;
+}
+
+.plan-card {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    padding: 30px;
+    text-align: center;
+    width: 300px;
+    transition: 0.3s;
+}
+
+.plan-card:hover {
+    transform: translateY(-5px);
+}
+
+.plan-card.featured {
+    border: 2px solid #1F6FE3;
+    transform: scale(1.05);
+}
+
+.plan-card h2 {
+    color: #1F6FE3;
+}
+
+.price {
+    font-size: 3em;
+    font-weight: bold;
+}
+
+.per-month {
+    font-size: 0.4em;
+    color: #777;
+}
+
+.plan-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.plan-card ul li {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.select-btn {
+    display: inline-block;
+    background-color: #c7a600;
+    color: white;
+    padding: 15px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    width: 100%;
+}
+
+.select-btn:hover {
+    background-color: #FFD400;
+}
+
+footer {
+    background-color: #212121;
+    color: #aaa;
+    text-align: center;
+    padding: 15px 0;
+}
+
+@media (max-width: 900px) {
+    .pricing-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🎬 Flowy</h1>
+    <p>Escolha o plano perfeito para você</p>
+</header>
+
+<main class="pricing-container">
+
+    <div class="plan-card">
+        <h2>Plano Arroz com Feijão</h2>
+        <p class="price">R$ 18,90<span class="per-month">/mês</span></p>
+        <ul>
+            <li>✅ 2 Telas simultâneas</li>
+            <li>✅ Resolução HD</li>
+            <li>✅ Catálogo completo</li>
+            <li>❌ Sem download</li>
+        </ul>
+        <a href="pagamento.html" class="select-btn">Assinar Arroz c/ Feijão</a>
+
+    </div>
+
+    <div class="plan-card featured">
+        <h2>Plano Strogonoff</h2>
+        <p class="price">R$ 29,90<span class="per-month">/mês</span></p>
+        <ul>
+            <li>✅ 4 Telas simultâneas</li>
+            <li>✅ Download ilimitado</li>
+            <li>✅ HD</li>
+        </ul>
+<a href="pagamento.html" class="select-btn">Assinar Strogonoff</a>
+
+
+    </div>
+
+    <div class="plan-card">
+        <h2>Plano Churrasco</h2>
+        <p class="price">R$ 67,67<span class="per-month">/mês</span></p>
+        <ul>
+            <li>✅ 10 Telas</li>
+            <li>✅ 8K</li>
+            <li>✅ Tudo liberado</li>
+        </ul>
+<a href="pagamento.html" class="select-btn">Assinar Churrasco</a>
+
+    </div>
+
+</main>
+
+<footer>
+    &copy; 2025 Flowy
+</footer>
+
+</body>
+</html>
